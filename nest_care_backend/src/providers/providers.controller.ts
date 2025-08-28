@@ -8,7 +8,7 @@ export class ProvidersController {
   constructor(private readonly providersService: ProvidersService) {}
 
   // GET /providers?city=Hyderabad OR /providers?zip=500016
-  
+
   @Get()
   async getAll(
     @Query('city') city?: string,
